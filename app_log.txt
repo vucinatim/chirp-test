@@ -1,0 +1,744 @@
+2025-06-18 15:06:37.859 | --- Log Started ---
+2025-06-18 15:06:37.859 | UI: Initializing...
+2025-06-18 15:06:37.875 | UI: Initialized.
+2025-06-18 15:06:37.876 | UI_TEXT: (Listening en-US -> de-DE. Press Ctrl+C to stop)
+2025-06-18 15:06:42.767 | UI_TEXT: (en-US): show
+2025-06-18 15:06:42.866 | UI_TEXT: (en-US): show this
+2025-06-18 15:06:42.880 | UI_TEXT: (en-US): Show this off.
+2025-06-18 15:06:43.239 | UI_TEXT: (en-US): Show
+2025-06-18 15:06:43.331 | UI_TEXT: (en-US): Show this
+2025-06-18 15:06:43.789 | UI_TEXT: (en-US): Show this off
+2025-06-18 15:06:43.827 | UI_TEXT: (en-US): Show this off
+2025-06-18 15:06:43.842 | UI_TEXT: (en-US): Show this off
+2025-06-18 15:06:44.043 | UI_TEXT: (en-US): Show this off
+2025-06-18 15:06:44.276 | UI_TEXT: (en-US): Show this off
+2025-06-18 15:06:44.311 | UI_TEXT: (en-US): Show this off
+2025-06-18 15:06:44.327 | UI_TEXT: (en-US): Show this off
+2025-06-18 15:06:44.335 | UI_TEXT: (en-US): Show this off you literally
+2025-06-18 15:06:44.697 | UI_TEXT: (en-US): Show this off you literally pasted
+2025-06-18 15:06:44.806 | UI_TEXT: (en-US): Show this off you literally pasted
+2025-06-18 15:06:44.832 | UI_TEXT: (en-US): Show this off you literally pasted it in
+2025-06-18 15:06:44.947 | UI_TEXT: (en-US): Show this off you literally pasted it in
+2025-06-18 15:06:45.315 | UI_TEXT: (en-US): Show this off you literally pasted it in I can
+2025-06-18 15:06:45.345 | UI_TEXT: (en-US): Show this off you literally pasted it in I can
+2025-06-18 15:06:45.715 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click
+2025-06-18 15:06:45.779 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click
+2025-06-18 15:06:45.842 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run
+2025-06-18 15:06:46.355 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all
+2025-06-18 15:06:46.386 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all
+2025-06-18 15:06:46.413 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all
+2025-06-18 15:06:46.768 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all
+2025-06-18 15:06:46.812 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all
+2025-06-18 15:06:46.845 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or
+2025-06-18 15:06:46.848 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can
+2025-06-18 15:06:46.854 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go
+2025-06-18 15:06:47.255 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through
+2025-06-18 15:06:47.288 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all or I can go through
+2025-06-18 15:06:47.305 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through
+2025-06-18 15:06:47.324 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and
+2025-06-18 15:06:47.341 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click
+2025-06-18 15:06:47.772 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click
+2025-06-18 15:06:47.828 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click
+2025-06-18 15:06:47.919 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all or I can go through and click
+2025-06-18 15:06:47.937 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all or I can go through and click and
+2025-06-18 15:06:47.958 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all or I can go through and click and play
+2025-06-18 15:06:48.268 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on
+2025-06-18 15:06:48.300 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each
+2025-06-18 15:06:48.348 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the
+2025-06-18 15:06:48.884 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the
+2025-06-18 15:06:48.885 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the
+2025-06-18 15:06:48.898 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different
+2025-06-18 15:06:48.923 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different
+2025-06-18 15:06:48.954 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different
+2025-06-18 15:06:49.281 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different
+2025-06-18 15:06:49.315 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel
+2025-06-18 15:06:49.347 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements
+2025-06-18 15:06:49.749 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements
+2025-06-18 15:06:49.798 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that
+2025-06-18 15:06:49.830 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that
+2025-06-18 15:06:50.320 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it
+2025-06-18 15:06:50.359 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it
+2025-06-18 15:06:50.382 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats
+2025-06-18 15:06:50.764 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats
+2025-06-18 15:06:50.812 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats
+2025-06-18 15:06:50.863 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and
+2025-06-18 15:06:50.897 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and
+2025-06-18 15:06:51.276 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands
+2025-06-18 15:06:51.340 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands
+2025-06-18 15:06:51.403 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands
+2025-06-18 15:06:51.423 | UI_TEXT: (en-US): show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly
+2025-06-18 15:06:51.851 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly.
+2025-06-18 15:06:51.931 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly.
+2025-06-18 15:06:51.980 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly. I can
+2025-06-18 15:06:52.013 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly. I can even
+2025-06-18 15:06:52.350 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly. I can even
+2025-06-18 15:06:52.352 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly. I can even
+2025-06-18 15:06:52.352 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly. I can even
+2025-06-18 15:06:52.371 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly. I can even prettify
+2025-06-18 15:06:52.836 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly. I can even prettify
+2025-06-18 15:06:52.895 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly. I can even prettify it
+2025-06-18 15:06:52.914 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly. I can even prettify it with
+2025-06-18 15:06:52.994 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly. I can even prettify it with
+2025-06-18 15:06:53.033 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly. I can even prettify it with one
+2025-06-18 15:06:53.072 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly. I can even prettify it with one
+2025-06-18 15:06:53.237 | UI_TEXT: (en-US): Show this off you literally pasted it in I can click run all or I can go through and click and play on each of the different sequel statements that it formats and understands correctly. I can even prettify it with one clip if I click.
+2025-06-18 15:06:54.268 | UI_TEXT: (de-DE): Show this off. You literally paste it in. I can click run all or I can go through and click play on each of the different SQL statements that it formats and understands correctly. I could even prioritize it with one click. When I click
+2025-06-18 15:06:55.838 | UI_TEXT: (en-US):  and
+2025-06-18 15:06:55.890 | UI_TEXT: (en-US):  and run
+2025-06-18 15:06:55.909 | UI_TEXT: (en-US):  and runs
+2025-06-18 15:06:56.289 | UI_TEXT: (en-US):  and runs all
+2025-06-18 15:06:56.351 | UI_TEXT: (en-US):  and
+2025-06-18 15:06:56.386 | UI_TEXT: (en-US):  and
+2025-06-18 15:06:56.424 | UI_TEXT: (en-US):  And
+2025-06-18 15:06:56.781 | UI_TEXT: (en-US):  And runs
+2025-06-18 15:06:56.843 | UI_TEXT: (en-US):  And runs
+2025-06-18 15:06:56.860 | UI_TEXT: (en-US):  And runs all
+2025-06-18 15:06:57.231 | UI_TEXT: (en-US):  And runs all of
+2025-06-18 15:06:57.245 | UI_TEXT: (en-US):  And runs all of these
+2025-06-18 15:06:57.272 | UI_TEXT: (en-US):  And runs all of these things.
+2025-06-18 15:06:57.915 | UI_TEXT: (de-DE): Run all, it now goes through and runs all of these things.
+2025-06-18 15:06:58.797 | UI_TEXT: (en-US):  wrote
+2025-06-18 15:06:58.841 | UI_TEXT: (en-US):  wrote here
+2025-06-18 15:06:59.370 | UI_TEXT: (en-US):  wrote here and
+2025-06-18 15:06:59.416 | UI_TEXT: (en-US):  wrote
+2025-06-18 15:06:59.454 | UI_TEXT: (en-US):  wrote Here
+2025-06-18 15:06:59.747 | UI_TEXT: (en-US):  wrote here,
+2025-06-18 15:06:59.871 | UI_TEXT: (en-US):  Wrote here. And
+2025-06-18 15:06:59.875 | UI_TEXT: (en-US):  Wrote here. And now
+2025-06-18 15:07:00.218 | UI_TEXT: (en-US):  Wrote here, and now
+2025-06-18 15:07:00.241 | UI_TEXT: (en-US):  Wrote here, and now if we
+2025-06-18 15:07:00.246 | UI_TEXT: (en-US):  Wrote here, and now if we hop back.
+2025-06-18 15:07:00.910 | UI_TEXT: (de-DE): Das habe ich gerade hier geschrieben und jetzt springen wir zurück.
+2025-06-18 15:07:01.271 | UI_TEXT: (en-US):  once
+2025-06-18 15:07:01.308 | UI_TEXT: (en-US):  as well as we
+2025-06-18 15:07:01.348 | UI_TEXT: (en-US):  As well as we see.
+2025-06-18 15:07:01.457 | UI_TEXT: (en-US):  as well as we see I
+2025-06-18 15:07:01.790 | UI_TEXT: (en-US):  as well as we see I have
+2025-06-18 15:07:01.794 | UI_TEXT: (en-US):  as well as we see I have
+2025-06-18 15:07:01.874 | UI_TEXT: (en-US):  more
+2025-06-18 15:07:02.297 | UI_TEXT: (en-US):  orders
+2025-06-18 15:07:02.357 | UI_TEXT: (en-US):  orders in
+2025-06-18 15:07:02.405 | UI_TEXT: (en-US):  orders in my
+2025-06-18 15:07:02.430 | UI_TEXT: (de-DE): Wenn wir auf die Tabellen schauen, sehen wir, dass ich
+2025-06-18 15:07:02.761 | UI_TEXT: (en-US):  orders in my us
+2025-06-18 15:07:02.787 | UI_TEXT: (en-US):  orders
+2025-06-18 15:07:02.811 | UI_TEXT: (en-US):  orders
+2025-06-18 15:07:02.841 | UI_TEXT: (en-US):  orders in
+2025-06-18 15:07:02.866 | UI_TEXT: (en-US):  orders in my
+2025-06-18 15:07:02.888 | UI_TEXT: (en-US):  orders in my
+2025-06-18 15:07:03.286 | UI_TEXT: (en-US):  orders in my
+2025-06-18 15:07:03.376 | UI_TEXT: (en-US):  orders in my
+2025-06-18 15:07:03.764 | UI_TEXT: (en-US):  orders in my user's tables
+2025-06-18 15:07:03.784 | UI_TEXT: (en-US):  orders in my user's tables
+2025-06-18 15:07:03.812 | UI_TEXT: (en-US):  orders in my user's tables that
+2025-06-18 15:07:04.276 | UI_TEXT: (en-US):  orders in my user's tables that
+2025-06-18 15:07:04.298 | UI_TEXT: (en-US):  orders in my user's tables that were
+2025-06-18 15:07:04.304 | UI_TEXT: (en-US):  orders in my user's tables that were both
+2025-06-18 15:07:04.792 | UI_TEXT: (en-US):  orders in my user's tables that were both created
+2025-06-18 15:07:05.248 | UI_TEXT: (en-US):  in
+2025-06-18 15:07:05.308 | UI_TEXT: (en-US):  in with
+2025-06-18 15:07:05.444 | UI_TEXT: (de-DE): Meine Bestellungen in meinen Benutzertabellen, die beide erstellt wurden,
+2025-06-18 15:07:05.804 | UI_TEXT: (en-US):  in with a
+2025-06-18 15:07:05.834 | UI_TEXT: (en-US):  in with a bunch of
+2025-06-18 15:07:05.924 | UI_TEXT: (en-US):  in
+2025-06-18 15:07:06.276 | UI_TEXT: (en-US):  in with a bunch of
+2025-06-18 15:07:06.950 | UI_TEXT: (de-DE): gefüllt mit einer Menge an Daten.
+2025-06-18 15:07:07.321 | UI_TEXT: (en-US):  dat
+2025-06-18 15:07:07.341 | UI_TEXT: (en-US):  data
+2025-06-18 15:07:07.360 | UI_TEXT: (en-US):  data this
+2025-06-18 15:07:07.396 | UI_TEXT: (en-US):  data, this is
+2025-06-18 15:07:07.453 | UI_TEXT: (en-US):  data, this is one.
+2025-06-18 15:07:07.485 | UI_TEXT: (en-US):  data, this is one of
+2025-06-18 15:07:07.793 | UI_TEXT: (en-US):  data,
+2025-06-18 15:07:07.810 | UI_TEXT: (en-US):  data, this
+2025-06-18 15:07:07.835 | UI_TEXT: (en-US):  data, this is
+2025-06-18 15:07:07.884 | UI_TEXT: (en-US):  data, this is one
+2025-06-18 15:07:08.339 | UI_TEXT: (en-US):  data, this is one of
+2025-06-18 15:07:08.366 | UI_TEXT: (en-US):  data, this is one of
+2025-06-18 15:07:08.383 | UI_TEXT: (en-US):  data, this is one of those
+2025-06-18 15:07:08.852 | UI_TEXT: (en-US):  data, this is one of those
+2025-06-18 15:07:08.853 | UI_TEXT: (en-US):  data, this is one of those
+2025-06-18 15:07:08.853 | UI_TEXT: (en-US):  data, this is one of those tools
+2025-06-18 15:07:08.853 | UI_TEXT: (en-US):  data, this is one of those tools that
+2025-06-18 15:07:09.263 | UI_TEXT: (en-US):  data, this is one of those tools that you
+2025-06-18 15:07:09.293 | UI_TEXT: (en-US):  data, this is one of those tools that you don't
+2025-06-18 15:07:09.880 | UI_TEXT: (en-US):  data, this is one of those tools that you don't realize
+2025-06-18 15:07:09.905 | UI_TEXT: (en-US):  Data, this is one of those tools that you don't realize
+2025-06-18 15:07:09.988 | UI_TEXT: (en-US):  data, this is one of those tools that you don't realize
+2025-06-18 15:07:10.243 | UI_TEXT: (en-US):  data, this is one of those tools that you don't realize
+2025-06-18 15:07:10.259 | UI_TEXT: (en-US):  data, this is one of those tools that you don't realize
+2025-06-18 15:07:10.301 | UI_TEXT: (en-US):  Data, this is one of those tools that you don't realize
+2025-06-18 15:07:10.708 | UI_TEXT: (en-US):  data, this is one of those tools that you don't realize
+2025-06-18 15:07:10.721 | UI_TEXT: (en-US):  data, this is one of those tools that you don't realize is essential to
+2025-06-18 15:07:10.764 | UI_TEXT: (en-US):  Data, this is one of those tools that you don't realize is essential to your
+2025-06-18 15:07:10.785 | UI_TEXT: (en-US):  Data, this is one of those tools that you don't realize is essential to your life
+2025-06-18 15:07:10.838 | UI_TEXT: (en-US):  Data, this is one of those tools that you don't realize is essential to your life
+2025-06-18 15:07:11.290 | UI_TEXT: (en-US):  Data, this is one of those tools that you don't realize is essential to your life
+2025-06-18 15:07:11.308 | UI_TEXT: (en-US):  Data, this is one of those tools that you don't realize is essential to your life until
+2025-06-18 15:07:11.320 | UI_TEXT: (en-US):  Data, this is one of those tools that you don't realize is essential to your life until you
+2025-06-18 15:07:11.736 | UI_TEXT: (en-US):  Data, this is one of those tools that you don't realize is essential to your life until you have it.
+2025-06-18 15:07:12.316 | UI_TEXT: (en-US):  even
+2025-06-18 15:07:12.433 | UI_TEXT: (en-US):  even though
+2025-06-18 15:07:12.470 | UI_TEXT: (de-DE): Als ich das gemacht habe, ist das eines der Tools, die man nicht versteht, bis man es in seinem Leben hat.
+2025-06-18 15:07:12.781 | UI_TEXT: (en-US):  even with
+2025-06-18 15:07:12.845 | UI_TEXT: (en-US):  even though we're sending
+2025-06-18 15:07:12.969 | UI_TEXT: (en-US):  Even though it's setting it up.
+2025-06-18 15:07:12.991 | UI_TEXT: (en-US):  Even
+2025-06-18 15:07:13.242 | UI_TEXT: (en-US):  Even
+2025-06-18 15:07:13.266 | UI_TEXT: (en-US):  Even though
+2025-06-18 15:07:13.386 | UI_TEXT: (en-US):  Even though it's setting it up.
+2025-06-18 15:07:13.472 | UI_TEXT: (en-US):  Even though it's setting it up
+2025-06-18 15:07:13.801 | UI_TEXT: (en-US):  Even though it's setting it up
+2025-06-18 15:07:13.817 | UI_TEXT: (en-US):  Even though it's setting it up
+2025-06-18 15:07:13.848 | UI_TEXT: (en-US):  Even though it's setting it up.
+2025-06-18 15:07:13.873 | UI_TEXT: (en-US):  Even though it's setting it up. I
+2025-06-18 15:07:13.934 | UI_TEXT: (en-US):  Even though it's setting it up. I
+2025-06-18 15:07:14.254 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed
+2025-06-18 15:07:14.271 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up
+2025-06-18 15:07:14.303 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the
+2025-06-18 15:07:14.335 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the
+2025-06-18 15:07:14.395 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the sequel
+2025-06-18 15:07:14.740 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the sequel
+2025-06-18 15:07:14.800 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the sequel
+2025-06-18 15:07:14.849 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the sequel
+2025-06-18 15:07:14.899 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the sequel
+2025-06-18 15:07:14.957 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the sequel
+2025-06-18 15:07:14.978 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the sequel initially
+2025-06-18 15:07:15.281 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the sequel initially and
+2025-06-18 15:07:15.293 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the sequel initially and I
+2025-06-18 15:07:15.312 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the sequel initially and I
+2025-06-18 15:07:15.346 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the sequel initially and I needed
+2025-06-18 15:07:15.381 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the sequel initially and I needed to
+2025-06-18 15:07:15.704 | UI_TEXT: (en-US):  Even though it's setting it up. I screwed up the sequel initially and I needed to drop.
+2025-06-18 15:07:15.737 | UI_TEXT: (en-US):  the
+2025-06-18 15:07:15.788 | UI_TEXT: (en-US):  the table
+2025-06-18 15:07:16.436 | UI_TEXT: (de-DE): Und jetzt, als ich es zusammenstellte, habe ich das Sequel initialisiert und musste es wieder entfernen.
+2025-06-18 15:07:16.438 | UI_TEXT: (en-US):  the table
+2025-06-18 15:07:17.006 | UI_TEXT: (de-DE): Table, like
+2025-06-18 15:07:19.303 | UI_TEXT: (en-US):  I
+2025-06-18 15:07:19.337 | UI_TEXT: (en-US):  I click.
+2025-06-18 15:07:19.394 | UI_TEXT: (en-US):  I click drop.
+2025-06-18 15:07:19.749 | UI_TEXT: (en-US):  I
+2025-06-18 15:07:19.775 | UI_TEXT: (en-US):  I click
+2025-06-18 15:07:19.821 | UI_TEXT: (en-US):  I click
+2025-06-18 15:07:19.892 | UI_TEXT: (en-US):  I click
+2025-06-18 15:07:19.906 | UI_TEXT: (en-US):  I click drop
+2025-06-18 15:07:20.351 | UI_TEXT: (en-US):  I click drop
+2025-06-18 15:07:20.371 | UI_TEXT: (en-US):  I click drop instead.
+2025-06-18 15:07:20.782 | UI_TEXT: (en-US):  I click drop instead.
+2025-06-18 15:07:20.834 | UI_TEXT: (en-US):  I click drop instead. It's
+2025-06-18 15:07:21.222 | UI_TEXT: (en-US):  I click drop instead. It's
+2025-06-18 15:07:21.259 | UI_TEXT: (en-US):  I click drop instead. It's so
+2025-06-18 15:07:21.345 | UI_TEXT: (en-US):  I click drop instead. It's so
+2025-06-18 15:07:21.775 | UI_TEXT: (en-US):  I click drop instead. It's so nice
+2025-06-18 15:07:21.794 | UI_TEXT: (en-US):  I click drop instead. It's so nice
+2025-06-18 15:07:21.830 | UI_TEXT: (en-US):  I click drop instead. It's so nice to
+2025-06-18 15:07:21.837 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be
+2025-06-18 15:07:22.210 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able
+2025-06-18 15:07:22.251 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to.
+2025-06-18 15:07:22.817 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to
+2025-06-18 15:07:23.284 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just
+2025-06-18 15:07:23.320 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just
+2025-06-18 15:07:23.376 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just
+2025-06-18 15:07:23.737 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just
+2025-06-18 15:07:23.832 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface
+2025-06-18 15:07:23.867 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface
+2025-06-18 15:07:23.885 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with
+2025-06-18 15:07:24.338 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with
+2025-06-18 15:07:24.367 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with
+2025-06-18 15:07:24.406 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your
+2025-06-18 15:07:24.773 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your
+2025-06-18 15:07:24.889 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your
+2025-06-18 15:07:24.920 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your
+2025-06-18 15:07:25.337 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting
+2025-06-18 15:07:25.340 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things
+2025-06-18 15:07:25.824 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up.
+2025-06-18 15:07:25.854 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up
+2025-06-18 15:07:25.891 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up
+2025-06-18 15:07:26.286 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up.
+2025-06-18 15:07:26.317 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if
+2025-06-18 15:07:26.349 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're
+2025-06-18 15:07:26.407 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're
+2025-06-18 15:07:26.873 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're
+2025-06-18 15:07:26.874 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning
+2025-06-18 15:07:26.874 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning
+2025-06-18 15:07:26.883 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up
+2025-06-18 15:07:27.282 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot
+2025-06-18 15:07:27.285 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of
+2025-06-18 15:07:27.298 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of
+2025-06-18 15:07:27.333 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of different
+2025-06-18 15:07:27.715 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of different
+2025-06-18 15:07:27.754 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of different
+2025-06-18 15:07:27.773 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of different services
+2025-06-18 15:07:27.801 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of different services
+2025-06-18 15:07:28.306 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of different services
+2025-06-18 15:07:28.308 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of different services or
+2025-06-18 15:07:28.388 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of different services or
+2025-06-18 15:07:28.740 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of different services or applications
+2025-06-18 15:07:28.787 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of different services or applications or
+2025-06-18 15:07:28.839 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of different services or applications or
+2025-06-18 15:07:28.856 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of different services or applications or
+2025-06-18 15:07:29.283 | UI_TEXT: (en-US):  I click drop instead. It's so nice to be able to just interface with your database as you're setting things up. And if you're spinning up a lot of different services or applications or crying out different.
+2025-06-18 15:07:30.467 | UI_TEXT: (de-DE): Ich könnte in die SQL-Konsole gehen und es schreiben, aber ich kann hier klicken, klicken, drop instead. Es ist so schön, mit deiner Datenbank einfach ins Interface zu gehen, wenn du Dinge aufstellst. Und wenn du viele verschiedene Dienste oder Anwendungen aufstellst oder verschiedene Techniken ausprobierst,
+2025-06-18 15:07:31.952 | UI_TEXT: (en-US):  health
+2025-06-18 15:07:32.300 | UI_TEXT: (en-US):  helps
+2025-06-18 15:07:32.477 | UI_TEXT: (en-US):  helps a
+2025-06-18 15:07:32.523 | UI_TEXT: (en-US):  helps a Time
+2025-06-18 15:07:32.739 | UI_TEXT: (en-US):  helps
+2025-06-18 15:07:32.838 | UI_TEXT: (en-US):  helps a
+2025-06-18 15:07:33.326 | UI_TEXT: (en-US):  helps a time
+2025-06-18 15:07:33.413 | UI_TEXT: (en-US):  Helps a time.
+2025-06-18 15:07:33.836 | UI_TEXT: (en-US):  Helps a time. That's
+2025-06-18 15:07:34.016 | UI_TEXT: (en-US):  Helps a time. That's all
+2025-06-18 15:07:34.061 | UI_TEXT: (en-US):  Helps a time. That's all
+2025-06-18 15:07:34.220 | UI_TEXT: (en-US):  Helps a time. That's all
+2025-06-18 15:07:34.377 | UI_TEXT: (en-US):  Helps a time. That's all
+2025-06-18 15:07:34.453 | UI_TEXT: (en-US):  Helps a time. That's all
+2025-06-18 15:07:34.550 | UI_TEXT: (en-US):  Helps a time. That's all
+2025-06-18 15:07:34.595 | UI_TEXT: (en-US):  Helps a time. That's all it
+2025-06-18 15:07:34.771 | UI_TEXT: (en-US):  Helps a time. That's all it did.
+2025-06-18 15:07:34.786 | UI_TEXT: (en-US):  Helps a time. That's all it did. It
+2025-06-18 15:07:34.822 | UI_TEXT: (en-US):  Helps a time. That's all it did it
+2025-06-18 15:07:34.857 | UI_TEXT: (en-US):  Helps a time. That's all it did it would be
+2025-06-18 15:07:35.257 | UI_TEXT: (en-US):  Helps a time. That's all it did it would be worth
+2025-06-18 15:07:35.271 | UI_TEXT: (en-US):  Helps a time. That's all it did it would be worth it,
+2025-06-18 15:07:35.371 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it.
+2025-06-18 15:07:35.402 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But
+2025-06-18 15:07:35.839 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But
+2025-06-18 15:07:35.856 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the
+2025-06-18 15:07:35.876 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact
+2025-06-18 15:07:35.895 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they
+2025-06-18 15:07:36.283 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they
+2025-06-18 15:07:36.301 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they
+2025-06-18 15:07:36.322 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer
+2025-06-18 15:07:36.383 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer
+2025-06-18 15:07:36.467 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer
+2025-06-18 15:07:36.766 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a
+2025-06-18 15:07:36.787 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full
+2025-06-18 15:07:36.842 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full
+2025-06-18 15:07:37.294 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full
+2025-06-18 15:07:37.325 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting
+2025-06-18 15:07:37.363 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting
+2025-06-18 15:07:37.385 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with
+2025-06-18 15:07:37.759 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates
+2025-06-18 15:07:37.794 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates
+2025-06-18 15:07:37.816 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for
+2025-06-18 15:07:38.354 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for
+2025-06-18 15:07:38.378 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for
+2025-06-18 15:07:38.425 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every
+2025-06-18 15:07:38.770 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every
+2025-06-18 15:07:38.905 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every
+2025-06-18 15:07:38.957 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework
+2025-06-18 15:07:39.033 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework
+2025-06-18 15:07:39.266 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and
+2025-06-18 15:07:39.382 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and
+2025-06-18 15:07:39.412 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool
+2025-06-18 15:07:39.460 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool
+2025-06-18 15:07:39.837 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to
+2025-06-18 15:07:39.860 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use
+2025-06-18 15:07:40.281 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use
+2025-06-18 15:07:40.340 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use
+2025-06-18 15:07:40.380 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use
+2025-06-18 15:07:40.757 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one
+2025-06-18 15:07:40.809 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of
+2025-06-18 15:07:40.885 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of
+2025-06-18 15:07:40.933 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the
+2025-06-18 15:07:40.970 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best
+2025-06-18 15:07:41.077 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best
+2025-06-18 15:07:41.312 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best
+2025-06-18 15:07:41.395 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best
+2025-06-18 15:07:41.432 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards
+2025-06-18 15:07:41.457 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards
+2025-06-18 15:07:41.805 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever
+2025-06-18 15:07:41.900 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever
+2025-06-18 15:07:41.937 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever
+2025-06-18 15:07:41.967 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used
+2025-06-18 15:07:41.998 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used
+2025-06-18 15:07:42.334 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for
+2025-06-18 15:07:42.346 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for
+2025-06-18 15:07:42.436 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for
+2025-06-18 15:07:42.468 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing
+2025-06-18 15:07:42.772 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all
+2025-06-18 15:07:42.806 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of
+2025-06-18 15:07:42.893 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this
+2025-06-18 15:07:43.268 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this
+2025-06-18 15:07:43.373 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this
+2025-06-18 15:07:43.480 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this
+2025-06-18 15:07:43.787 | UI_TEXT: (en-US):  Helps a time. That's all it did. It would be worth it. But the fact that they offer a full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa.
+2025-06-18 15:07:44.734 | UI_TEXT: (en-US):  sell
+2025-06-18 15:07:44.771 | UI_TEXT: (en-US):  sells
+2025-06-18 15:07:45.303 | UI_TEXT: (en-US):  sells server
+2025-06-18 15:07:45.346 | UI_TEXT: (en-US):  sells servers
+2025-06-18 15:07:49.071 | UI_TEXT: (de-DE): [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language] [Foreign Language]
+2025-06-18 15:07:49.074 | UI_TEXT: (en-US):  sells
+2025-06-18 15:07:49.075 | UI_TEXT: (en-US):  sells servers
+2025-06-18 15:07:49.075 | UI_TEXT: (en-US):  well
+2025-06-18 15:07:49.076 | UI_TEXT: (en-US):  well, the
+2025-06-18 15:07:49.079 | UI_TEXT: (en-US):  Well the C.
+2025-06-18 15:07:49.080 | UI_TEXT: (en-US):  Well the CD.
+2025-06-18 15:07:49.082 | UI_TEXT: (en-US):  Well the CDN.
+2025-06-18 15:07:49.082 | UI_TEXT: (en-US):  well the CD and
+2025-06-18 15:07:49.085 | UI_TEXT: (en-US):  Well the CDN crap.
+2025-06-18 15:07:49.086 | UI_TEXT: (en-US):  Well
+2025-06-18 15:07:49.086 | UI_TEXT: (en-US):  Well the
+2025-06-18 15:07:49.734 | UI_TEXT: (de-DE): ähnliche Erfahrung beim Hosting mit Servern
+2025-06-18 15:07:49.736 | UI_TEXT: (en-US):  Well the CDN crap.
+2025-06-18 15:07:49.737 | UI_TEXT: (en-US):  You don't.
+2025-06-18 15:07:49.737 | UI_TEXT: (en-US):  you
+2025-06-18 15:07:49.738 | UI_TEXT: (en-US):  You don't.
+2025-06-18 15:07:49.739 | UI_TEXT: (en-US):  You don't need to set up.
+2025-06-18 15:07:49.739 | UI_TEXT: (en-US):  you don't need to set up your
+2025-06-18 15:07:49.740 | UI_TEXT: (en-US):  you
+2025-06-18 15:07:50.416 | UI_TEXT: (de-DE): einschließlich aller CD-Händler
+2025-06-18 15:07:50.417 | UI_TEXT: (en-US):  you don't need to set up your
+2025-06-18 15:07:51.007 | UI_TEXT: (de-DE): Normalerweise müssen Sie sich selbst aufstellen.
+2025-06-18 15:07:55.462 | UI_TEXT: (en-US):  so
+2025-06-18 15:07:55.531 | UI_TEXT: (en-US):  so I
+2025-06-18 15:07:55.575 | UI_TEXT: (en-US):  so I have
+2025-06-18 15:07:55.678 | UI_TEXT: (en-US):  so I have Dot.
+2025-06-18 15:07:55.834 | UI_TEXT: (en-US):  so I have
+2025-06-18 15:07:55.863 | UI_TEXT: (en-US):  so I have linked.
+2025-06-18 15:07:55.881 | UI_TEXT: (en-US):  so
+2025-06-18 15:07:55.887 | UI_TEXT: (en-US):  so I have dot link.
+2025-06-18 15:07:56.746 | UI_TEXT: (de-DE): Es ist ein unglaublicher Service, ich bin wirklich damit zufrieden. Ich habe das Gefühl, ihr werdet es auch sein. Wenn ihr euch heute eincheckt, bekommt ihr $50 als Kredit gratis bei swidev.link.
+2025-06-18 15:08:01.830 | UI_TEXT: (de-DE): This is a project that I built.
+2025-06-18 15:08:02.013 | UI_TEXT: Streaming stopped by user.
+2025-06-18 15:08:02.014 | UI: Cleaning up...
+2025-06-18 15:08:02.014 | UI: Cleanup complete.
+2025-06-18 15:08:02.014 | --- Log Ended ---
+2025-06-18 15:31:51.547 | --- Log Started ---
+2025-06-18 15:31:51.548 | UI: Initializing...
+2025-06-18 15:31:51.563 | UI: Initialized.
+2025-06-18 15:31:51.563 | UI_TEXT: (Listening en-US -> de-DE. Press Ctrl+C to stop)
+2025-06-18 15:31:53.553 | UI_TEXT: (en-US): around
+2025-06-18 15:31:53.648 | UI_TEXT: (en-US): but
+2025-06-18 15:31:54.530 | UI_TEXT: (en-US): but
+2025-06-18 15:31:55.411 | UI_TEXT: (de-DE): Aber, warte mal, warte mal.
+2025-06-18 15:31:55.702 | UI_TEXT: (en-US):  patch
+2025-06-18 15:31:56.177 | UI_TEXT: (en-US):  patch
+2025-06-18 15:31:56.648 | UI_TEXT: (en-US):  patch here
+2025-06-18 15:31:57.261 | UI_TEXT: (de-DE): Patch
+2025-06-18 15:32:02.675 | UI_TEXT: (de-DE): Ah.
+2025-06-18 15:32:03.680 | UI_TEXT: (en-US):  spinning
+2025-06-18 15:32:03.711 | UI_TEXT: (en-US):  spinning up
+2025-06-18 15:32:04.122 | UI_TEXT: (en-US):  spinning up a lot
+2025-06-18 15:32:04.153 | UI_TEXT: (en-US):  spinning up a lot of
+2025-06-18 15:32:04.224 | UI_TEXT: (en-US):  spinning up a lot of different
+2025-06-18 15:32:04.583 | UI_TEXT: (en-US):  spinning
+2025-06-18 15:32:04.604 | UI_TEXT: (en-US):  spinning up
+2025-06-18 15:32:04.608 | UI_TEXT: (en-US):  spinning up a lot of different
+2025-06-18 15:32:05.147 | UI_TEXT: (en-US):  applications
+2025-06-18 15:32:05.226 | UI_TEXT: (de-DE): Albaner
+2025-06-18 15:32:06.075 | UI_TEXT: (en-US):  applications
+2025-06-18 15:32:10.551 | UI_TEXT: (en-US):  applications
+2025-06-18 15:32:11.073 | UI_TEXT: (de-DE): Google Assistant
+2025-06-18 15:32:12.622 | UI_TEXT: (en-US):  but
+2025-06-18 15:32:12.661 | UI_TEXT: (en-US):  but the
+2025-06-18 15:32:12.678 | UI_TEXT: (en-US):  but the fact
+2025-06-18 15:32:12.745 | UI_TEXT: (en-US):  but the fact that
+2025-06-18 15:32:12.792 | UI_TEXT: (en-US):  but the fact that they
+2025-06-18 15:32:13.148 | UI_TEXT: (en-US):  But
+2025-06-18 15:32:13.188 | UI_TEXT: (en-US):  But the
+2025-06-18 15:32:13.207 | UI_TEXT: (en-US):  But the fact
+2025-06-18 15:32:13.577 | UI_TEXT: (en-US):  But the fact that
+2025-06-18 15:32:13.585 | UI_TEXT: (en-US):  But the fact that they
+2025-06-18 15:32:13.706 | UI_TEXT: (en-US):  But the fact that they offer.
+2025-06-18 15:32:13.728 | UI_TEXT: (en-US):  but the fact that they offer
+2025-06-18 15:32:14.083 | UI_TEXT: (en-US):  but the fact that they offer
+2025-06-18 15:32:14.170 | UI_TEXT: (en-US):  but the fact that they offer
+2025-06-18 15:32:14.250 | UI_TEXT: (en-US):  but the fact that they offer
+2025-06-18 15:32:14.538 | UI_TEXT: (en-US):  but the fact that they offer full
+2025-06-18 15:32:14.597 | UI_TEXT: (en-US):  But the fact that they offer full
+2025-06-18 15:32:14.666 | UI_TEXT: (en-US):  But the fact that they offer full hosting
+2025-06-18 15:32:14.715 | UI_TEXT: (en-US):  but the fact that they offer full hosting
+2025-06-18 15:32:15.079 | UI_TEXT: (en-US):  but the fact that they offer full hosting with
+2025-06-18 15:32:15.132 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates
+2025-06-18 15:32:15.549 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for
+2025-06-18 15:32:15.572 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for
+2025-06-18 15:32:15.691 | UI_TEXT: (en-US):  But the fact that they offer full hosting with templates for
+2025-06-18 15:32:15.749 | UI_TEXT: (en-US):  But the fact that they offer full hosting with templates for
+2025-06-18 15:32:16.137 | UI_TEXT: (en-US):  But the fact that they offer full hosting with templates for every
+2025-06-18 15:32:16.159 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every
+2025-06-18 15:32:16.192 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every
+2025-06-18 15:32:16.611 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework
+2025-06-18 15:32:16.642 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework
+2025-06-18 15:32:16.725 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework
+2025-06-18 15:32:16.745 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework
+2025-06-18 15:32:16.792 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and
+2025-06-18 15:32:16.849 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool
+2025-06-18 15:32:17.206 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool
+2025-06-18 15:32:17.589 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to
+2025-06-18 15:32:17.655 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use
+2025-06-18 15:32:17.685 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use
+2025-06-18 15:32:18.059 | UI_TEXT: (en-US):  But the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use
+2025-06-18 15:32:18.089 | UI_TEXT: (en-US):  But the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one
+2025-06-18 15:32:18.130 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the
+2025-06-18 15:32:18.168 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the
+2025-06-18 15:32:18.638 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best
+2025-06-18 15:32:18.644 | UI_TEXT: (en-US):  But the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best
+2025-06-18 15:32:19.095 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best
+2025-06-18 15:32:19.151 | UI_TEXT: (en-US):  But the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best
+2025-06-18 15:32:19.167 | UI_TEXT: (en-US):  But the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards
+2025-06-18 15:32:19.184 | UI_TEXT: (en-US):  But the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever
+2025-06-18 15:32:19.578 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever
+2025-06-18 15:32:19.612 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever
+2025-06-18 15:32:19.632 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used
+2025-06-18 15:32:19.651 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used
+2025-06-18 15:32:19.671 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for
+2025-06-18 15:32:19.703 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for
+2025-06-18 15:32:19.776 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for
+2025-06-18 15:32:20.132 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing
+2025-06-18 15:32:20.146 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all
+2025-06-18 15:32:20.159 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of
+2025-06-18 15:32:20.582 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this.
+2025-06-18 15:32:20.636 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this
+2025-06-18 15:32:20.701 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this
+2025-06-18 15:32:20.724 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this
+2025-06-18 15:32:21.074 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this
+2025-06-18 15:32:21.106 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this
+2025-06-18 15:32:21.199 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a
+2025-06-18 15:32:21.288 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly
+2025-06-18 15:32:21.672 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly
+2025-06-18 15:32:21.715 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa
+2025-06-18 15:32:21.751 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa
+2025-06-18 15:32:21.774 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like
+2025-06-18 15:32:22.063 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like
+2025-06-18 15:32:22.244 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience
+2025-06-18 15:32:22.695 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for
+2025-06-18 15:32:22.718 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for
+2025-06-18 15:32:22.811 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for
+2025-06-18 15:32:22.880 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for
+2025-06-18 15:32:23.120 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for
+2025-06-18 15:32:23.233 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for like
+2025-06-18 15:32:23.562 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for like
+2025-06-18 15:32:23.586 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for like we're going
+2025-06-18 15:32:23.610 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for like we're going to
+2025-06-18 15:32:24.123 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for like we're going to
+2025-06-18 15:32:24.207 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for like we're going to translate
+2025-06-18 15:32:24.585 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for like we're going to translate that.
+2025-06-18 15:32:27.241 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for like we're going to translate that
+2025-06-18 15:32:28.162 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for like we're going to translate that you
+2025-06-18 15:32:28.569 | UI_TEXT: (en-US):  but the fact that they offer full hosting with templates for every framework and Tool you'd ever want to use one of the best dashboards I've ever used for managing all of this a truly versa like experience for like we're going to translate that you
+2025-06-18 15:32:29.354 | UI_TEXT: (de-DE): Das ist aber auch nicht so, dass man es nicht machen kann, aber es ist nicht so, dass man es unbedingt machen muss.
+2025-06-18 15:32:35.108 | UI_TEXT: (de-DE): Das ist eigentlich nur ein LLM-Chat, den ich hier zeige.
+2025-06-18 15:32:42.962 | UI_TEXT: (de-DE): Aber jetzt, wo es so lange dauert, wirst du sehen, dass es bei der Übersetzung scheitert. Es wird „d e d e“ sagen, aber in der englischen Sprache.
+2025-06-18 15:32:47.720 | UI_TEXT: (en-US):  expect
+2025-06-18 15:32:48.133 | UI_TEXT: (en-US):  expect
+2025-06-18 15:32:48.596 | UI_TEXT: (en-US):  show
+2025-06-18 15:32:48.680 | UI_TEXT: (de-DE): Es gibt einige, die sich auf die Seite legen.
+2025-06-18 15:32:49.087 | UI_TEXT: (en-US):  showing
+2025-06-18 15:32:49.167 | UI_TEXT: (en-US):  showing how
+2025-06-18 15:32:49.265 | UI_TEXT: (en-US):  showing how they could
+2025-06-18 15:32:49.569 | UI_TEXT: (en-US):  showing how they could actually
+2025-06-18 15:32:50.119 | UI_TEXT: (en-US):  showing how they could actually
+2025-06-18 15:32:51.583 | UI_TEXT: (en-US):  showing how they could actually
+2025-06-18 15:32:52.479 | UI_TEXT: (de-DE): Neregal
+2025-06-18 15:32:58.098 | UI_TEXT: (de-DE): Ich muss das Auto voll machen.
+2025-06-18 15:33:05.391 | UI_TEXT: (de-DE): Na jeden Grund, was war das Problem? War es ein konkreten Problem?
+2025-06-18 15:33:05.546 | UI_TEXT: (en-US): Yup.
+2025-06-18 15:33:06.127 | UI_TEXT: (en-US): yup, but
+2025-06-18 15:33:06.188 | UI_TEXT: (en-US): yup return
+2025-06-18 15:33:06.208 | UI_TEXT: (en-US): yup
+2025-06-18 15:33:06.270 | UI_TEXT: (en-US): yup,
+2025-06-18 15:33:06.538 | UI_TEXT: (en-US): yup,
+2025-06-18 15:33:06.582 | UI_TEXT: (en-US): yup, return
+2025-06-18 15:33:06.595 | UI_TEXT: (en-US): yup, return to
+2025-06-18 15:33:07.113 | UI_TEXT: (en-US): yup, return to the
+2025-06-18 15:33:07.528 | UI_TEXT: (en-US):  yup, return to the
+2025-06-18 15:33:08.157 | UI_TEXT: (de-DE): Ja, ich arbeite da
+2025-06-18 15:33:08.579 | UI_TEXT: (en-US):  the
+2025-06-18 15:33:08.746 | UI_TEXT: (en-US):  the patch
+2025-06-18 15:33:09.047 | UI_TEXT: (en-US):  the
+2025-06-18 15:33:09.082 | UI_TEXT: (en-US):  the patch
+2025-06-18 15:33:09.596 | UI_TEXT: (en-US):  the patch
+2025-06-18 15:33:10.380 | UI_TEXT: (de-DE): Da warte.
+2025-06-18 15:33:10.532 | UI_TEXT: (en-US):  you
+2025-06-18 15:33:10.621 | UI_TEXT: (en-US):  to set
+2025-06-18 15:33:10.673 | UI_TEXT: (en-US):  to set it.
+2025-06-18 15:33:10.819 | UI_TEXT: (en-US):  to set it to
+2025-06-18 15:33:11.131 | UI_TEXT: (en-US):  to set it to die.
+2025-06-18 15:33:11.161 | UI_TEXT: (en-US):  to set
+2025-06-18 15:33:11.181 | UI_TEXT: (en-US):  to set it
+2025-06-18 15:33:11.273 | UI_TEXT: (en-US):  to set it
+2025-06-18 15:33:11.556 | UI_TEXT: (en-US):  to set it to
+2025-06-18 15:33:11.712 | UI_TEXT: (en-US):  to set it to
+2025-06-18 15:33:12.038 | UI_TEXT: (en-US):  to set it to
+2025-06-18 15:33:12.141 | UI_TEXT: (en-US):  to set it to the Germany
+2025-06-18 15:33:12.317 | UI_TEXT: (en-US):  to set it to the Germany
+2025-06-18 15:33:12.594 | UI_TEXT: (en-US):  to set it to the Germany
+2025-06-18 15:33:13.044 | UI_TEXT: (en-US):  to set it to the Germany bios language.
+2025-06-18 15:33:15.648 | UI_TEXT: (en-US):  to set it to the Germany bios language
+2025-06-18 15:33:16.150 | UI_TEXT: (en-US):  to set it to the Germany bios language.
+2025-06-18 15:33:17.774 | UI_TEXT: (en-US):  To set it to the Germany bios language.
+2025-06-18 15:33:18.221 | UI_TEXT: (en-US):  to set it to the Germany bios language
+2025-06-18 15:33:18.549 | UI_TEXT: (en-US):  to set it to the Germany bios language tie example
+2025-06-18 15:33:19.065 | UI_TEXT: (en-US):  to set it to the Germany bios language tie example
+2025-06-18 15:33:19.979 | UI_TEXT: (de-DE): Es wird immer nur auf Englisch gesagt.
+2025-06-18 15:33:20.153 | UI_TEXT: (en-US):  de
+2025-06-18 15:33:20.199 | UI_TEXT: (en-US):  de la
+2025-06-18 15:33:20.390 | UI_TEXT: (en-US):  Della bull
+2025-06-18 15:33:20.583 | UI_TEXT: (en-US):  de la bushe.
+2025-06-18 15:33:20.640 | UI_TEXT: (en-US):  De La Bouche
+2025-06-18 15:33:20.824 | UI_TEXT: (en-US):  de la bouche some
+2025-06-18 15:33:21.057 | UI_TEXT: (en-US):  de la
+2025-06-18 15:33:21.063 | UI_TEXT: (en-US):  de la bouche
+2025-06-18 15:33:21.594 | UI_TEXT: (en-US):  de la bouche some
+2025-06-18 15:33:22.634 | UI_TEXT: (en-US):  de la bouche some
+2025-06-18 15:33:23.133 | UI_TEXT: (en-US):  de la bouche some football.
+2025-06-18 15:33:23.195 | UI_TEXT: (en-US):  de la bouche some football
+2025-06-18 15:33:23.641 | UI_TEXT: (en-US):  de la bouche some football
+2025-06-18 15:33:23.681 | UI_TEXT: (en-US):  de la bouche some football
+2025-06-18 15:33:23.715 | UI_TEXT: Streaming stopped by user.
+2025-06-18 15:33:23.715 | UI: Cleaning up...
+2025-06-18 15:33:23.715 | UI: Cleanup complete.
+2025-06-18 15:33:23.715 | --- Log Ended ---
+2025-06-18 15:37:01.896 | --- Log Started ---
+2025-06-18 15:37:01.896 | UI: Initializing...
+2025-06-18 15:37:01.903 | UI: Initialized.
+2025-06-18 15:37:01.931 | SpeechAsyncClient initialized successfully.
+2025-06-18 15:37:01.931 | UI_TEXT: Speech client initialized.
+2025-06-18 15:37:02.827 | UI_TEXT: Using recognizer: projects/671276208627/locations/us-central1/recognizers/chirp-test-recognizer
+2025-06-18 15:37:02.827 | Using recognizer: projects/671276208627/locations/us-central1/recognizers/chirp-test-recognizer
+2025-06-18 15:37:02.828 | UI_TEXT: (Listening en-US -> de-DE. Press Ctrl+C to stop)
+2025-06-18 15:37:02.828 | Streaming started: en-US -> de-DE
+2025-06-18 15:37:02.828 | ERROR_ASYNC_MAIN: An error occurred: 'async for' requires an object with __aiter__ method, got coroutine
+2025-06-18 15:37:02.828 | UI_TEXT: An error occurred: 'async for' requires an object with __aiter__ method, got coroutine
+2025-06-18 15:37:02.829 | ERROR_ASYNC_OUTER: Unhandled exception: 'SpeechAsyncClient' object has no attribute 'close'
+2025-06-18 15:41:27.068 | --- Log Started ---
+2025-06-18 15:41:27.068 | UI: Initializing...
+2025-06-18 15:41:27.075 | UI: Initialized.
+2025-06-18 15:41:27.098 | SpeechAsyncClient initialized and context entered.
+2025-06-18 15:41:27.098 | UI_TEXT: Speech client initialized.
+2025-06-18 15:41:27.955 | UI_TEXT: Using recognizer: projects/671276208627/locations/us-central1/recognizers/chirp-test-recognizer
+2025-06-18 15:41:27.955 | Using recognizer: projects/671276208627/locations/us-central1/recognizers/chirp-test-recognizer
+2025-06-18 15:41:27.956 | UI_TEXT: (Listening en-US -> de-DE. Press Ctrl+C to stop)
+2025-06-18 15:41:27.956 | Streaming started: en-US -> de-DE
+2025-06-18 15:41:31.861 | UI_TEXT: (en-US): a
+2025-06-18 15:41:31.934 | UI_TEXT: (en-US): Oh.
+2025-06-18 15:41:31.957 | UI_TEXT: (en-US): Honda
+2025-06-18 15:41:32.048 | UI_TEXT: (en-US): a Honda
+2025-06-18 15:41:32.563 | UI_TEXT: (en-US): the Depp
+2025-06-18 15:41:32.629 | UI_TEXT: (en-US): the deployment
+2025-06-18 15:41:32.909 | UI_TEXT: (en-US): the
+2025-06-18 15:41:32.934 | UI_TEXT: (en-US): the deployment
+2025-06-18 15:41:32.983 | UI_TEXT: (en-US): the deployment
+2025-06-18 15:41:33.465 | UI_TEXT: (en-US): the deployment
+2025-06-18 15:41:33.881 | UI_TEXT: (en-US): the deployment crash
+2025-06-18 15:41:33.931 | UI_TEXT: (en-US): the deployment crash
+2025-06-18 15:41:34.000 | UI_TEXT: (en-US): the deployment crash
+2025-06-18 15:41:34.049 | UI_TEXT: (en-US): the deployment crash
+2025-06-18 15:41:34.077 | UI_TEXT: (en-US): the deployment crash
+2025-06-18 15:41:34.129 | UI_TEXT: (en-US): the deployment crash
+2025-06-18 15:41:34.165 | UI_TEXT: (en-US): the deployment crash
+2025-06-18 15:41:34.387 | UI_TEXT: (en-US): the deployment crash
+2025-06-18 15:41:34.429 | UI_TEXT: (en-US): the deployment crash SML
+2025-06-18 15:41:34.803 | UI_TEXT: (en-US): the deployment crash SML notifications
+2025-06-18 15:41:35.470 | UI_TEXT: (en-US): the deployment crash SML notifications
+2025-06-18 15:41:35.586 | UI_TEXT: (en-US): the deployment crash SML notifications
+2025-06-18 15:41:35.893 | UI_TEXT: (en-US): the deployment crash SML notifications
+2025-06-18 15:41:36.051 | UI_TEXT: (en-US): the deployment crash SML notifications
+2025-06-18 15:41:36.115 | UI_TEXT: (en-US): the deployment crash SML notifications
+2025-06-18 15:41:36.178 | UI_TEXT: (en-US): the deployment crash SML notifications
+2025-06-18 15:41:36.414 | UI_TEXT: (en-US): the deployment crash SML notifications
+2025-06-18 15:41:36.496 | UI_TEXT: (en-US): The deployment crash SML notifications at
+2025-06-18 15:41:36.834 | UI_TEXT: (en-US): The deployment crash SML notifications at the moment. We were
+2025-06-18 15:41:36.848 | UI_TEXT: (en-US): The deployment crash SML notifications at the moment. We were Inked or
+2025-06-18 15:41:36.861 | UI_TEXT: (en-US): The deployment crash SML notifications at the moment. We were Inked or
+2025-06-18 15:41:37.423 | UI_TEXT: (de-DE): Aha, da.
+2025-06-18 15:41:37.948 | UI_TEXT: (en-US):  right
+2025-06-18 15:41:38.352 | UI_TEXT: (en-US):  right
+2025-06-18 15:41:38.839 | UI_TEXT: (de-DE): Okay.
+2025-06-18 15:41:39.595 | UI_TEXT: (en-US):  you
+2025-06-18 15:41:39.815 | UI_TEXT: (en-US):  you'll
+2025-06-18 15:41:39.950 | UI_TEXT: (en-US):  You'll deploy.
+2025-06-18 15:41:40.123 | UI_TEXT: (en-US):  You'll deployment.
+2025-06-18 15:41:40.173 | UI_TEXT: (en-US):  you'll deployment for
+2025-06-18 15:41:40.402 | UI_TEXT: (en-US):  you'll
+2025-06-18 15:41:40.419 | UI_TEXT: (en-US):  you'll deployment
+2025-06-18 15:41:40.476 | UI_TEXT: (en-US):  You'll deployment
+2025-06-18 15:41:40.919 | UI_TEXT: (en-US):  You'll deployment for
+2025-06-18 15:41:40.957 | UI_TEXT: (en-US):  You'll deployment for
+2025-06-18 15:41:40.997 | UI_TEXT: (en-US):  You'll deployment for
+2025-06-18 15:41:41.308 | UI_TEXT: (en-US):  You'll deployment for certain
+2025-06-18 15:41:41.455 | UI_TEXT: (en-US):  You'll deployment for certain
+2025-06-18 15:41:41.499 | UI_TEXT: (en-US):  You'll deployment for certain notifications
+2025-06-18 15:41:41.961 | UI_TEXT: (en-US):  You'll deployment for certain notifications
+2025-06-18 15:41:42.341 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome
+2025-06-18 15:41:42.418 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome
+2025-06-18 15:41:42.477 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in
+2025-06-18 15:41:42.992 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML.
+2025-06-18 15:41:43.519 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML
+2025-06-18 15:41:43.952 | UI_TEXT: (en-US):  you'll deployment for certain notifications Chrome in SML
+2025-06-18 15:41:43.989 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML
+2025-06-18 15:41:44.019 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash
+2025-06-18 15:41:44.460 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash
+2025-06-18 15:41:44.482 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash
+2025-06-18 15:41:44.547 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash within
+2025-06-18 15:41:44.914 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash within
+2025-06-18 15:41:44.964 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash within
+2025-06-18 15:41:45.028 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash within staging
+2025-06-18 15:41:45.429 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash within staging environment.
+2025-06-18 15:41:46.023 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash within staging
+2025-06-18 15:41:46.050 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash within staging
+2025-06-18 15:41:46.855 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash within staging environment and everyone.
+2025-06-18 15:41:46.936 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash within staging environment
+2025-06-18 15:41:47.352 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash within staging environment
+2025-06-18 15:41:47.489 | UI_TEXT: (en-US):  you'll deployment for certain notifications Chrome in SML crash within staging environment
+2025-06-18 15:41:47.596 | UI_TEXT: (en-US):  You'll deployment for certain notifications Chrome in SML crash within staging environment
+2025-06-18 15:41:47.638 | UI_TEXT: (en-US):  you'll deployment for certain notifications Chrome in SML crash within staging environment
+2025-06-18 15:41:47.820 | UI_TEXT: (en-US):  you'll deployment for certain notifications Chrome in SML crash within staging environment
+2025-06-18 15:41:48.040 | UI_TEXT: (en-US):  you'll deployment for certain notifications Chrome in SML crash within staging environment and everyone so you don't
+2025-06-18 15:41:48.356 | UI_TEXT: (en-US):  you'll deployment for certain notifications Chrome in SML crash within staging environment and everyone so you don't have
+2025-06-18 15:41:48.374 | UI_TEXT: (en-US):  you'll deployment for certain notifications Chrome in SML crash within staging environment and everyone so you don't have
+2025-06-18 15:41:48.917 | UI_TEXT: (de-DE): [TO REMOVE]
+2025-06-18 15:41:49.541 | UI_TEXT: (en-US):  I
+2025-06-18 15:41:49.947 | UI_TEXT: (en-US):  I don't.
+2025-06-18 15:41:50.334 | UI_TEXT: (en-US):  I don't.
+2025-06-18 15:41:50.956 | UI_TEXT: (en-US):  I
+2025-06-18 15:41:51.970 | UI_TEXT: (en-US):  I don't know. Yeah.
+2025-06-18 15:41:52.429 | UI_TEXT: (en-US):  I don't know. Yeah, yeah.
+2025-06-18 15:41:52.504 | UI_TEXT: (en-US):  I don't know. Yeah,
+2025-06-18 15:41:52.994 | UI_TEXT: (en-US):  I don't know. Yeah, yeah.
+2025-06-18 15:41:53.007 | UI_TEXT: (en-US):  I don't know. Yeah, yeah.
+2025-06-18 15:41:53.841 | UI_TEXT: (en-US):  I don't know. Yeah, yeah. Yes.
+2025-06-18 15:41:53.909 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes,
+2025-06-18 15:41:54.055 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes,
+2025-06-18 15:41:54.157 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes.
+2025-06-18 15:41:54.366 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is
+2025-06-18 15:41:54.444 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is
+2025-06-18 15:41:54.938 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay,
+2025-06-18 15:41:54.939 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay
+2025-06-18 15:41:54.985 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris
+2025-06-18 15:41:55.416 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest.
+2025-06-18 15:41:55.461 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest,
+2025-06-18 15:41:55.489 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest.
+2025-06-18 15:41:55.962 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest,
+2025-06-18 15:41:56.052 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest.
+2025-06-18 15:41:56.146 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest,
+2025-06-18 15:41:56.489 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest, okay.
+2025-06-18 15:41:58.439 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest okay
+2025-06-18 15:41:58.512 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest Okay,
+2025-06-18 15:41:58.881 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest okay
+2025-06-18 15:41:58.943 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest, okay.
+2025-06-18 15:42:00.400 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest okay
+2025-06-18 15:42:00.452 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest, okay.
+2025-06-18 15:42:03.303 | UI_TEXT: (en-US):  I don't know. Yeah. Yeah. Yes. This is be so okay Chris interest, okay.
+2025-06-18 15:42:04.290 | UI_TEXT: (de-DE): Ja, itak ja. Ja. Ja, veš, ich bin, so sie es geschrieben, okay, Quiz entries. Okay, gut. Aber dann ist es dann wirklich, dass du alle diese Daten hast, wenn du klickst, ja.
+2025-06-18 15:42:04.841 | UI_TEXT: (en-US):  the
+2025-06-18 15:42:05.518 | UI_TEXT: (en-US):  the
+2025-06-18 15:42:05.568 | UI_TEXT: (en-US):  the
+2025-06-18 15:42:07.992 | UI_TEXT: (en-US):  but
+2025-06-18 15:42:08.912 | UI_TEXT: (en-US):  but this is
+2025-06-18 15:42:09.400 | UI_TEXT: (en-US):  But this is full.
+2025-06-18 15:42:09.407 | UI_TEXT: (en-US):  but this is
+2025-06-18 15:42:09.446 | UI_TEXT: (en-US):  But this is
+2025-06-18 15:42:09.487 | UI_TEXT: (en-US):  But this is
+2025-06-18 15:42:09.908 | UI_TEXT: (en-US):  But this is full
+2025-06-18 15:42:09.915 | UI_TEXT: (en-US):  But this is full dragon.
+2025-06-18 15:42:10.545 | UI_TEXT: (en-US):  But this is full Dragon
+2025-06-18 15:42:10.890 | UI_TEXT: (en-US):  But this is full dragon.
+2025-06-18 15:42:12.852 | UI_TEXT: (en-US):  But this is full dragon.
+2025-06-18 15:42:25.625 | UI_TEXT: (de-DE): Ja. OK. Da da da da da
+2025-06-18 15:42:26.036 | UI: Cleaning up...
+2025-06-18 15:42:26.036 | UI: Cleanup complete.
+2025-06-18 15:42:26.036 | --- Log Ended ---
